@@ -1,0 +1,618 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Devansh.Design | UI/UX Designer</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Tailwind -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            gold: '#D4AF37',
+            charcoal: '#121212',
+            deep: '#050505'
+          },
+          fontFamily: {
+            serif: ['Playfair Display'],
+            sans: ['Inter']
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="fixed w-full z-50 nav-ambient z-50 bg-black/80 backdrop-blur-md border-b border-white/5 transition-all duration-300">
+    <div class="max-w-[1440px] mx-auto px-6 h-20 flex items-center justify-between">
+      <span class="font-serif text-2xl font-bold pop-text">
+        Devansh.Design<span class="text-gold">.</span>
+      </span>
+      <div class="hidden md:flex space-x-12 text-gray-300">
+        <a class="nav-link" href="#about">About</a>
+        <a class="nav-link" href="#work">Work</a>
+        <a class="nav-link" href="#services">Skills</a>
+        <a class="nav-link" href="#contact">Contact</a>
+      </div>
+      <a href="#contact" class="hidden md:flex items-center gap-2 px-6 py-2 border border-gold/40 text-gold text-xs uppercase tracking-widest hover:bg-gold hover:text-black transition-all duration-500">
+                Let's Talk
+            </a>
+    </div>
+    
+    <div class="nav-ambient-glow"></div>
+  </nav>
+
+  <!-- HERO -->
+  <!-- <section id="about" class="min-h-screen pt-40 flex items-center">
+    <div class="max-w-[1440px] mx-auto px-6 h-20 flex items-center ">
+      <div class="space-y-10">
+        <span class="text-gold tracking-[0.45em] uppercase">UI/UX Designer</span>
+        <h1 class="font-serif text-7xl leading-tight">
+          Hello👋 I’m <br>
+          <span class="text-gold">Devansh Gediya</span>
+        </h1>
+        <p class="text-gray-400 max-w-lg border-l border-gold/30 pl-6">
+          Crafting digital ecosystems where user-centered design meets high-impact aesthetics.
+        </p>
+      </div>
+
+      <!-- <div class="flex justify-center lg:justify-end">
+        <div class="portrait-hover relative w-[420px] h-[580px]">
+          <div class="portrait-border absolute inset-0 border border-gold/30 translate-x-4 translate-y-4"></div>
+          <img src="dev.jpg" class="w-full h-full object-cover relative z-10 shadow-2xl">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent z-20"></div>
+        </div>
+      </div> -->
+       <!-- <div class="flex justify-center lg:justify-end">
+      <div class="relative w-[320px] h-[460px] lg:w-[450px] lg:h-[600px] portrait-hover grayscale hover:grayscale-0">
+        <div class="absolute inset-0 border border-gold/30 translate-x-4 translate-y-4 portrait-border"></div>
+        <img src="dev.jpg" class="w-full h-full object-cover relative z-10 shadow-2xl">
+        <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent z-20"></div>
+      </div>
+    </div>
+    </div>
+  </section> --> -->
+
+  <section id="about" class="min-h-screen flex items-center">
+  <div class="max-w-[1440px] mx-auto px-6 grid lg:grid-cols-2 gap-16 items-center">
+    <div class="order-2 lg:order-1 space-y-8 reveal hero-float-text">
+    <div class="space-y-5">
+      <div class="flex items-center gap-5">
+        <div class="w-12 h-[1px] bg-gold"></div>
+        <span class="text-gold tracking-[0.45em] uppercase pop-text">UI/UX Designer</span>
+      </div>
+
+      <h1 class="font-serif text-5xl md:text-7xl xl:text-8xl leading-[1.05]">
+        <span class="block pop-text">Hello 👋 I’m</span>
+        <span class="block text-gold pop-text">Devansh Gediya</span>
+      </h1>
+
+      <p class="text-gray-400 max-w-lg border-l border-gold/30 pl-6">
+        Crafting digital ecosystems where user-centered design meets
+        high-impact aesthetics.
+      </p>
+    </div>
+    </div>
+
+    <div class="order-1 lg:order-2 flex justify-center lg:justify-end reveal hero-float-image">
+    <div class="flex justify-center lg:justify-end">
+      <div class="relative w-[320px] h-[460px] lg:w-[450px] lg:h-[600px] portrait-hover grayscale hover:grayscale-0">
+        <div class="absolute inset-0 border border-gold/30 translate-x-4 translate-y-4 portrait-border"></div>
+        <img src="dev.jpg" class="w-full h-full object-cover relative z-10 shadow-2xl">
+        <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent z-20"></div>
+      </div>
+    </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- Skills & Tools -->
+<section id="services" class="py-24 bg-black">
+  <!-- Outer container controls side spacing -->
+  <div class="max-w-[1500px] mx-auto px-6">
+
+    <!-- Grid -->
+    <div class="grid grid-cols-3 md:grid-cols-3 gap-10"  >
+
+      <!-- Card 1 -->
+      <div class="bg-charcoal border border-gold/30 rounded-2xl p-10
+                  shadow-[0_30px_80px_rgba(212,175,55,0.15)]">
+
+        <div class="w-14 h-14 mb-8 flex items-center justify-center
+                    border border-gold/40 rounded-full text-gold">
+          <i data-lucide="layers" class="w-7 h-7"></i>
+        </div>
+
+        <h3 class="text-2xl font-serif text-white mb-3">
+          UI Design
+        </h3>  <p class="text-sm text-gray-400 leading-relaxed">
+          Pixel-perfect interfaces, design systems, and responsive layouts
+          designed for clarity and visual consistency.
+        </p>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="bg-charcoal border border-gold/30 rounded-2xl p-10
+                  shadow-[0_30px_80px_rgba(212,175,55,0.15)]">
+
+        <div class="w-14 h-14 mb-8 flex items-center justify-center
+                    border border-gold/40 rounded-full text-gold">
+          <i data-lucide="search" class="w-7 h-7"></i>
+        </div>
+
+        <h3 class="text-2xl font-serif text-white mb-3">
+          UX Research
+        </h3>
+
+        <p class="text-sm text-gray-400 leading-relaxed">
+          User interviews, personas, journey mapping, and usability testing
+          to validate design decisions.
+        </p>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="bg-charcoal border border-gold/30 rounded-2xl p-10
+                  shadow-[0_30px_80px_rgba(212,175,55,0.15)]">
+
+        <div class="w-14 h-14 mb-8 flex items-center justify-center
+                    border border-gold/40 rounded-full text-gold">
+          <i data-lucide="search" class="w-7 h-7"></i>
+        </div>
+
+        <h3 class="text-2xl font-serif text-white mb-3">
+          Prototyping
+        </h3>
+
+        <p class="text-sm text-gray-400 leading-relaxed">
+          High-fidelity interactive prototypes that bridge the gap
+          between design and development.
+        </p>
+      </div>
+      <!-- Card 3 -->
+      <div class="bg-charcoal border border-gold/30 rounded-2xl p-10
+                  shadow-[0_30px_80px_rgba(212,175,55,0.15)]">
+
+        <div class="w-14 h-14 mb-8 flex items-center justify-center
+                    border border-gold/40 rounded-full text-gold">
+          <i data-lucide="boxes" class="w-7 h-7"></i>
+        </div>
+
+        <h3 class="text-2xl font-serif text-white mb-3">
+          Design Systems
+        </h3>
+
+        <p class="text-sm text-gray-400 leading-relaxed">
+          Scalable component libraries ensuring consistency across
+          large-scale digital products.
+        </p>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Tools Marquee -->
+<div class="mt-20 pt-20 border-t border-white/5 reveal">
+  <div class="flex flex-wrap justify-center gap-16 sm:gap-24 opacity-60 hover:opacity-100 transition-opacity duration-500">
+
+    <!-- Tool -->
+    <div class="flex flex-col items-center gap-3 group cursor-default">
+      <i data-lucide="figma"
+         class="w-12 h-12 text-white group-hover:text-gold transition-colors"></i>
+      <span class="text-xs tracking-widest uppercase">
+        Figma
+      </span>
+    </div>
+
+    <!-- Tool -->
+    <div class="flex flex-col items-center gap-3 group cursor-default">
+      <i data-lucide="pen-tool"
+         class="w-12 h-12 text-white group-hover:text-gold transition-colors"></i>
+      <span class="text-xs tracking-widest uppercase">
+        Adobe XD
+      </span>
+    </div>
+
+    <!-- Tool -->
+    <div class="flex flex-col items-center gap-3 group cursor-default">
+      <i data-lucide="framer"
+         class="w-12 h-12 text-white group-hover:text-gold transition-colors"></i>
+      <span class="text-xs tracking-widest uppercase">
+        Framer
+      </span>
+    </div>
+
+    <!-- Tool -->
+    <div class="flex flex-col items-center gap-3 group cursor-default">
+      <i data-lucide="code"
+         class="w-12 h-12 text-white group-hover:text-gold transition-colors"></i>
+      <span class="text-xs tracking-widest uppercase">
+        Webflow
+      </span>
+    </div>
+
+  </div>
+</div>
+</section>
+</section>
+
+<!-- Projects Timeline -->
+<section class="py-32 bg-deep relative overflow-hidden">
+  
+  <!-- Vertical line -->
+  <div class="absolute left-1/2 top-0 bottom-0 w-[1px] bg-gradient-to-b from-transparent via-gold/30 to-transparent -translate-x-1/2 hidden md:block"></div>
+
+  <div class="max-w-[1100px] mx-auto px-6 relative z-10">
+
+    <!-- Heading -->
+    <div class="text-center mb-20">
+      <span class="text-gold text-xl uppercase tracking-[0.3em] block mb-3">
+        Selected Work
+      </span>
+      <h2 class="font-serif text-5xl text-white">
+        Case Studies & Projects
+      </h2>
+    </div>
+
+    <div class="space-y-20">
+
+      <!-- PROJECT 1 -->
+      <div class="timeline-item flex flex-col md:flex-row items-center gap-10">
+
+        <!-- Left -->
+        <div class="w-full md:w-1/2 md:pr-16 text-center md:text-right">
+          <span class="text-xs uppercase tracking-widest text-gray-500">
+            Case Study
+          </span>
+          <h3 class="text-2xl font-serif text-gold mt-2">
+            Wallpaper App
+          </h3>
+        </div>
+
+        <!-- Dot -->
+        <div class="timeline-dot hidden md:block"></div>
+
+        <!-- Card -->
+        <div class="w-full md:w-1/2 md:pl-16">
+          <div class="timeline-card bg-white/5 backdrop-blur-md border border-white/5 p-6 rounded-lg">
+            <p class="text-gray-400 text-sm leading-relaxed">
+              My wallpaper application focuses on delivering high-quality,
+              curated wallpapers with a smooth browsing experience. The interface
+              supports category-based discovery, fast loading, and seamless
+              previews while maintaining a clean and minimal UI. The goal was to
+              balance visual richness with performance and usability.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- PROJECT 2 -->
+      <div class="timeline-item flex flex-col md:flex-row-reverse items-center gap-10">
+
+        <div class="w-full md:w-1/2 md:pl-16 text-center md:text-left">
+          <span class="text-xs uppercase tracking-widest text-gray-500">
+            Re-Design
+          </span>
+          <h3 class="text-2xl font-serif text-gold mt-2">
+            Grocery Delivery App
+          </h3>
+        </div>
+
+        <div class="timeline-dot hidden md:block"></div>
+
+        <div class="w-full md:w-1/2 md:pr-16">
+          <div class="timeline-card bg-white/5 backdrop-blur-md border border-white/5 p-6 rounded-lg">
+            <p class="text-gray-400 text-sm leading-relaxed">
+              I redesigned the grocery delivery experience to simplify product
+              discovery and checkout flow. The interface emphasizes clarity,
+              quick access to essentials, and improved cart visibility to reduce
+              friction and help users complete orders faster with confidence.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- PROJECT 3 -->
+      <div class="timeline-item flex flex-col md:flex-row items-center gap-10">
+
+        <div class="w-full md:w-1/2 md:pr-16 text-center md:text-right">
+          <span class="text-xs uppercase tracking-widest text-gray-500">
+            Design
+          </span>
+          <h3 class="text-2xl font-serif text-gold mt-2">
+            Parking App
+          </h3>
+        </div>
+
+        <div class="timeline-dot hidden md:block"></div>
+
+        <div class="w-full md:w-1/2 md:pl-16">
+          <div class="timeline-card bg-white/5 backdrop-blur-md border border-white/5 p-6 rounded-lg">
+            <p class="text-gray-400 text-sm leading-relaxed">
+              This parking app concept helps users locate nearby parking spots
+              efficiently. I focused on intuitive navigation, real-time
+              availability indicators, and stress-free booking flows to reduce
+              time spent searching for parking in busy areas.
+            </p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+    <!-- Selected Work -->
+    <section id="work" class="py-24 bg-black">
+        <div class="max-w-[1440px] mx-auto px-6">
+            <div class="flex justify-between items-end mb-16 reveal">
+                <div>
+                    <span class="text-gold text-xs uppercase tracking-[0.3em] font-medium block mb-3">Portfolio</span>
+                    <h2 class="font-serif text-4xl text-white">Selected Works</h2>
+                </div>
+                <a href="#" class="hidden md:flex items-center gap-2 text-sm text-gray-400 hover:text-gold transition-colors uppercase tracking-widest">
+                    View All <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                </a>
+            </div>
+
+            <!-- Project Grid -->
+            <div class="space-y-24">
+                
+                <!-- Project 1 -->
+                <div class="group relative grid grid-cols-1 lg:grid-cols-12 gap-8 items-center reveal">
+                    <div class="lg:col-span-8 relative overflow-hidden rounded-sm">
+                        <div class="aspect-[16/9] overflow-hidden bg-charcoal">
+                            <img src="wallpaper.jpg" 
+                                 alt="Project 1" 
+                                 class="w-full h-full object-cover opacity-80 group-hover:opacity-100 group-hover:scale-105 transition-all duration-700">
+                        </div>
+                        <div class="absolute inset-0 bg-black/50 group-hover:bg-transparent transition-colors duration-700"></div>
+                    </div>
+                    <div class="lg:col-span-4 lg:-ml-12 relative z-10 pointer-events-none">
+                        <div class="bg-black/90 backdrop-blur-xl p-10 border-l border-gold shadow-2xl transform  translate-y-0 transition-transform duration-500">
+                            <span class="text-gold text-xs font-bold uppercase tracking-wider mb-2 block">Case Study</span>
+                            <h3 class="text-3xl font-serif text-white mb-4">WallCandy</h3>
+                            <p class="text-gray-400 font-light text-sm mb-6 leading-relaxed">
+                            My wallpaper application focuses on delivering high-quality, curated wallpapers with a smooth browsing experience. The interface supports category-based discovery, 
+                            fast loading, and seamless previews while maintaining a clean and minimal UI. 
+                            The goal was to balance visual richness with performance and usability.   
+                            </p>
+                            <ul class="flex flex-wrap gap-3 mb-8">
+                                <li class="text-[10px] uppercase border border-white/20 px-3 py-1 text-gray-400">Figma</li>
+                                <li class="text-[10px] uppercase border border-white/20 px-3 py-1 text-gray-400">Prototyping</li>
+                                <li class="text-[10px] uppercase border border-white/20 px-3 py-1 text-gray-400">iOS</li>
+                            </ul>
+                            <button class="pointer-events-auto text-white flex items-center gap-3 text-sm hover:text-gold transition-colors group/btn">
+                                View Case Study <i data-lucide="arrow-right" class="w-4 h-4 transform group-hover/btn:translate-x-1 transition-transform"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="group relative grid grid-cols-1 lg:grid-cols-12 gap-8 items-center reveal">
+                    <div class="lg:col-span-4 lg:order-1 order-2 lg:-mr-12 relative z-10 pointer-events-none">
+                        <div class="bg-black/90 backdrop-blur-xl p-10 border-r border-gold shadow-2xl lg:text-right">
+                            <span class="text-gold text-xs font-bold uppercase tracking-wider mb-2 block">Re-Design</span>
+                            <h3 class="text-3xl font-serif text-white mb-4">Grocery Delivery App</h3>
+                            <p class="text-gray-400 font-light text-sm mb-6 leading-relaxed">
+                             I redesigned the grocery delivery experience to simplify product discovery and checkout flow. 
+                             The interface emphasizes clarity, quick access to essentials, and improved cart visibility to reduce 
+                             friction and help users complete orders faster with confidence.                            
+                            </p>
+                            <ul class="flex flex-wrap lg:justify-end gap-3 mb-8">
+                                <li class="text-[10px] uppercase border border-white/20 px-3 py-1 text-gray-400">Web Design</li>
+                                <li class="text-[10px] uppercase border border-white/20 px-3 py-1 text-gray-400">Animation</li>
+                                <li class="text-[10px] uppercase border border-white/20 px-3 py-1 text-gray-400">WebGL</li>
+                            </ul>
+                            <button class="pointer-events-auto text-white flex items-center lg:justify-end gap-3 text-sm hover:text-gold transition-colors w-full group/btn">
+                                View Case Study <i data-lucide="arrow-right" class="w-4 h-4 transform group-hover/btn:translate-x-1 transition-transform"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="lg:col-span-8 lg:order-2 order-1 relative overflow-hidden rounded-sm">
+                        <div class="aspect-[16/9] overflow-hidden bg-charcoal">
+                            <img src="  " 
+                                 alt="Project 2" 
+                                 class="w-full h-full object-cover opacity-80 group-hover:opacity-100 group-hover:scale-105 transition-all duration-700">
+                        </div>
+                        <div class="absolute inset-0 bg-black/50 group-hover:bg-transparent transition-colors duration-700"></div>
+                    </div>
+                </div>
+                
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Design Process -->
+    <section class="py-24 bg-deep/50 border-t border-white/5">
+        <div class="max-w-[1440px] mx-auto px-6">
+            <div class="text-center mb-20 reveal">
+                <span class="text-gold text-xs uppercase tracking-[0.3em] font-medium block mb-3">Methodology</span>
+                <h2 class="font-serif text-4xl text-white">The Process</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-5 gap-8 relative">
+                <!-- Connectors for Desktop -->
+                <div class="hidden md:block absolute top-[28px] left-[10%] right-[10%] h-[1px] bg-white/10 z-0"></div>
+
+                <!-- Step 1 -->
+                <div class="text-center relative z-10 group reveal">
+                    <div class="w-14 h-14 mx-auto bg-black border border-gold text-gold font-serif text-xl flex items-center justify-center rounded-full mb-6 group-hover:bg-gold group-hover:text-black transition-colors duration-300">1</div>
+                    <h3 class="text-white text-lg font-serif mb-2">Discover</h3>
+                    <p class="text-xs text-gray-500 max-w-[150px] mx-auto leading-relaxed">Understanding the brand, the goals, and the user needs.</p>
+                </div>
+
+                <!-- Step 2 -->
+                <div class="text-center relative z-10 group reveal" style="transition-delay: 100ms;">
+                    <div class="w-14 h-14 mx-auto bg-black border border-white/20 text-gray-400 font-serif text-xl flex items-center justify-center rounded-full mb-6 group-hover:bg-gold group-hover:text-black transition-colors duration-300">2</div>
+                    <h3 class="text-white text-lg font-serif mb-2">Research</h3>
+                    <p class="text-xs text-gray-500 max-w-[150px] mx-auto leading-relaxed">Competitor analysis, user flows, and strutural planning.</p>
+                </div>
+
+                <!-- Step 3 -->
+                <div class="text-center relative z-10 group reveal" style="transition-delay: 200ms;">
+                    <div class="w-14 h-14 mx-auto bg-black border border-white/20 text-gray-400 font-serif text-xl flex items-center justify-center rounded-full mb-6 group-hover:bg-gold group-hover:text-black transition-colors duration-300">3</div>
+                    <h3 class="text-white text-lg font-serif mb-2">Wireframe</h3>
+                    <p class="text-xs text-gray-500 max-w-[150px] mx-auto leading-relaxed">Low-fidelity blueprints to establish layout and functionality.</p>
+                </div>
+
+                <!-- Step 4 -->
+                <div class="text-center relative z-10 group reveal" style="transition-delay: 300ms;">
+                    <div class="w-14 h-14 mx-auto bg-black border border-white/20 text-gray-400 font-serif text-xl flex items-center justify-center rounded-full mb-6 group-hover:bg-gold group-hover:text-black transition-colors duration-300">4</div>
+                    <h3 class="text-white text-lg font-serif mb-2">Design</h3>
+                    <p class="text-xs text-gray-500 max-w-[150px] mx-auto leading-relaxed">High-fidelity UI creation with pixel-perfect attention to detail.</p>
+                </div>
+
+                <!-- Step 5 -->
+                <div class="text-center relative z-10 group reveal" style="transition-delay: 400ms;">
+                    <div class="w-14 h-14 mx-auto bg-black border border-white/20 text-gray-400 font-serif text-xl flex items-center justify-center rounded-full mb-6 group-hover:bg-gold group-hover:text-black transition-colors duration-300">5</div>
+                    <h3 class="text-white text-lg font-serif mb-2">Deliver</h3>
+                    <p class="text-xs text-gray-500 max-w-[150px] mx-auto leading-relaxed">Development handoff, QA support, and launch strategy.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <!-- <section class="py-24 bg-black">
+        <div class="max-w-[1440px] mx-auto px-6">
+            <h2 class="font-serif text-3xl text-center text-white mb-16 reveal">Client Perspectives</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Card 1 -->
+                <!-- <div class="bg-charcoal p-10 relative group reveal">
+                    <i data-lucide="quote" class="w-8 h-8 text-gold mb-6 opacity-80"></i>
+                    <p class="text-gray-300 font-light italic leading-relaxed mb-8 text-sm">
+                        "The level of detail Alexander brings to the table is unmatched. The redesign of our platform not only looked stunning but increased our conversion rate by 200% in the first quarter."
+                    </p>
+                    <div class="flex items-center gap-4 border-t border-white/5 pt-6">
+                        <div>
+                            <p class="text-gold font-serif text-lg">Sarah Jenkins</p>
+                            <p class="text-xs text-gray-500 uppercase tracking-wider">CEO, Aura Labs</p>
+                        </div>
+                    </div>
+                </div> -->
+
+                <!-- Card 2 -->
+                <!-- <div class="bg-charcoal p-10 relative group reveal" style="transition-delay: 100ms;">
+                    <i data-lucide="quote" class="w-8 h-8 text-gold mb-6 opacity-80"></i>
+                    <p class="text-gray-300 font-light italic leading-relaxed mb-8 text-sm">
+                        "Working with Alex was seamless. He understood our luxury brand identity instantly. The final product feels expensive, fluid, and incredibly user-friendly."
+                    </p>
+                    <div class="flex items-center gap-4 border-t border-white/5 pt-6">
+                        <div>
+                            <p class="text-gold font-serif text-lg">David Chen</p>
+                            <p class="text-xs text-gray-500 uppercase tracking-wider">Director, Noir Fashion</p>
+                        </div>
+                    </div>
+                </div>
+
+             <!-- Card 3  -->
+                <!-- <div class="bg-charcoal p-10 relative group reveal" style="transition-delay: 200ms;">
+                    <i data-lucide="quote" class="w-8 h-8 text-gold mb-6 opacity-80"></i>
+                    <p class="text-gray-300 font-light italic leading-relaxed mb-8 text-sm">
+                        "A true professional who blends art with functionality. The design system he built for us has streamlined our development process significantly."
+                    </p>
+                    <div class="flex items-center gap-4 border-t border-white/5 pt-6">
+                        <div>
+                            <p class="text-gold font-serif text-lg">Elena Rossi</p>
+                            <p class="text-xs text-gray-500 uppercase tracking-wider">Product Lead, Fintech Co.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section> --> 
+    <!-- Contact Section -->
+    <section id="contact" class="py-32 bg-deep border-t border-white/5 relative overflow-hidden">
+        <div class="max-w-[800px] mx-auto px-6 relative z-10 text-center">
+            
+            <div class="mb-12 reveal">
+                <span class="text-gold text-xs uppercase tracking-[0.3em] font-medium block mb-4">Contact</span>
+                <h2 class="font-serif text-5xl md:text-6xl text-white mb-6">Let's Create Something <br><span class="text-gold">Meaningful</span></h2>
+                <p class="text-gray-400 font-light">Available for select freelance opportunities and consulting.</p>
+            </div>
+
+            <form class="space-y-6 text-left reveal">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div class="group">
+                        <label class="block text-xs uppercase text-gray-500 tracking-widest mb-2">Your Name</label>
+                        <input type="text" class="w-full bg-black border border-gray-800 p-4 text-white focus:outline-none focus:border-gold transition-colors duration-300 placeholder-white/10" placeholder="John Doe">
+                    </div>
+                    <div class="group">
+                        <label class="block text-xs uppercase text-gray-500 tracking-widest mb-2">Email Address</label>
+                        <input type="email" class="w-full bg-black border border-gray-800 p-4 text-white focus:outline-none focus:border-gold transition-colors duration-300 placeholder-white/10" placeholder="john@example.com">
+                    </div>
+                </div>
+                <div class="group">
+                    <label class="block text-xs uppercase text-gray-500 tracking-widest mb-2">Message</label>
+                    <textarea rows="4" class="w-full bg-black border border-gray-800 p-4 text-white focus:outline-none focus:border-gold transition-colors duration-300 placeholder-white/10" placeholder="Tell me about your project..."></textarea>
+                </div>
+                
+                <div class="text-center pt-8">
+                    <button type="button" class="bg-gold text-black px-12 py-4 uppercase font-bold text-xs tracking-widest hover:bg-white hover:shadow-[0_0_25px_rgba(212,175,55,0.4)] transition-all duration-300">
+                        Send Inquiry
+                    </button>
+                </div>
+            </form>
+
+            <div class="flex justify-center gap-8 mt-16 reveal">
+                <a href="#" class="text-gray-500 hover:text-gold transition-colors"><i data-lucide="linkedin" class="w-5 h-5"></i></a>
+                <a href="#" class="text-gray-500 hover:text-gold transition-colors"><i data-lucide="twitter" class="w-5 h-5"></i></a>
+                <a href="#" class="text-gray-500 hover:text-gold transition-colors"><i data-lucide="dribbble" class="w-5 h-5"></i></a>
+                <a href="#" class="text-gray-500 hover:text-gold transition-colors"><i data-lucide="instagram" class="w-5 h-5"></i></a>
+                <a href="mailto:hello@alexander.design" class="text-gray-500 hover:text-gold transition-colors"><i data-lucide="mail" class="w-5 h-5"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black py-12 border-t border-white/5">
+        <div class="max-w-[1440px] mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-6">
+            <div class="text-center md:text-left">
+                <span class="font-serif text-xl font-bold tracking-tighter text-white">Devansh.Design<span class="text-gold">.</span></span>
+                <p class="text-[10px] text-gray-600 uppercase tracking-widest mt-2">© 2026 All Rights Reserved</p>
+            </div>
+            
+            <div class="flex gap-8 text-[10px] text-gray-500 uppercase tracking-widest">
+                <a href="#" class="hover:text-gold transition-colors">Privacy</a>
+                <a href="#" class="hover:text-gold transition-colors">Terms</a>
+                <a href="#" class="hover:text-gold transition-colors">Sitemap</a>
+            </div>
+        </div>
+        <div id="projects"></div>
+
+    </footer>
+
+
+  <!-- JS -->
+  <script src="script.js"></script>
+  <script>
+fetch('data/projects.json')
+  .then(res => res.json())
+  .then(data => {
+    console.log(data); // render projects dynamically
+  });
+</script>
+
+</body>
+</html>

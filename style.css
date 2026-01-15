@@ -1,0 +1,201 @@
+/* ===== HERO FLOAT ANIMATION ===== */
+@keyframes floatSoft {
+  0% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+  100% {
+    transform: translateY(0);
+  }
+}
+
+@keyframes floatSoftSlow {
+  0% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-16px);
+  }
+  100% {
+    transform: translateY(0);
+  }
+}
+
+/* Apply to hero text */
+.hero-float-text {
+  animation: floatSoft 6s ease-in-out infinite;
+}
+
+/* Apply to hero image */
+.hero-float-image {
+  animation: floatSoftSlow 8s ease-in-out infinite;
+}
+
+
+body{
+  background:#000;
+  color:#fff;
+  overflow-x:hidden;
+}
+*{
+  transition-property:transform,box-shadow,color,background,border;
+  transition-duration:400ms;
+  transition-timing-function:cubic-bezier(.16,1,.3,1);
+}
+
+/* ================= NAV LINKS ================= */
+.nav-link{position:relative}
+.nav-link::after{
+  content:"";
+  position:absolute;
+  left:0; bottom:-6px;
+  width:0%; height:1px;
+  background:#D4AF37;
+}
+.nav-link:hover{color:#D4AF37}
+.nav-link:hover::after{width:100%}
+
+/* ================= TEXT POP ================= */
+.pop-text{
+  display:inline-block;
+}
+.pop-text:hover{
+  transform:translateY(-4px) scale(1.05);
+  text-shadow:0 10px 30px rgba(212,175,55,.25);
+}
+
+/* ================= IMAGE ================= */
+.portrait-hover:hover{
+  transform:translateY(-12px);
+  box-shadow:0 50px 120px rgba(212,175,55,.35);
+}
+.portrait-border{
+  transition:border-color .8s ease,transform .8s ease;
+}
+.portrait-hover:hover .portrait-border{
+  border-color:rgba(212,175,55,.9);
+  transform:translate(6px,6px);
+}
+
+/* ================= SECTION HOVER (SAFE) ================= */
+section{
+  position:relative;
+}
+section:not(:first-of-type):hover{
+  transform:translateY(-6px);
+}
+
+/* ================= HEADINGS ================= */
+h1 span,h2,h3{
+  display:inline-block;
+}
+h1 span:hover,
+h2:hover,
+h3:hover{
+  transform:translateY(-4px) scale(1.04);
+  text-shadow:0 10px 30px rgba(212,175,55,.25);
+}
+
+/* ================= CARDS ================= */
+.bg-charcoal:hover,
+.backdrop-blur-md:hover{
+  transform:translateY(-12px);
+  box-shadow:0 40px 90px rgba(212,175,55,.25);
+  border-color:rgba(212,175,55,.5);
+}
+
+/* ================= ICONS ================= */
+i:hover{
+  transform:scale(1.25);
+  color:#D4AF37;
+}
+
+/* ================= BUTTON ================= */
+button{
+  position:relative;
+  overflow:hidden;
+}
+button::after{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:rgba(255,255,255,.15);
+  transform:translateY(100%);
+}
+button:hover::after{
+  transform:translateY(0);
+}
+
+/* ================= NAVBAR (LOCKED) ================= */
+nav,
+nav *{
+  transform:none !important;
+  box-shadow:none !important;
+}
+
+nav{
+  background:transparent;
+  backdrop-filter:blur(10px);
+  transition:background-color .3s ease,backdrop-filter .3s ease;
+}
+
+/* Ambient glow */
+.nav-ambient{
+  position:relative;
+}
+.nav-ambient-glow{
+  position:absolute;
+  bottom:0;
+  left:50%;
+  transform:translateX(-50%);
+  width:65%;
+  height:1px;
+  background:linear-gradient(90deg,transparent,rgba(212,175,55,.7),transparent);
+  box-shadow:0 0 18px rgba(212,175,55,.45),0 0 45px rgba(212,175,55,.25);
+  opacity:.75;
+  pointer-events:none;
+}
+
+/* ========timeline========== */
+.timeline-item{
+  position:relative;
+}
+
+/* Dot (default) */
+.timeline-dot{
+  width:18px;
+  height:18px;
+  border-radius:50%;
+  background:#000;
+  border:2px solid #D4AF37;
+  z-index:10;
+  transition:all .45s cubic-bezier(.16,1,.3,1);
+}
+
+/* Card */
+.timeline-card{
+  background:rgba(255,255,255,.05);
+  backdrop-filter:blur(16px);
+  border:1px solid rgba(255,255,255,.08);
+  padding:36px;
+  border-radius:18px;
+  transition:all .45s cubic-bezier(.16,1,.3,1);
+}
+
+/* ===== HOVER EFFECT (ONLY) ===== */
+.timeline-item:hover .timeline-dot{
+  background:#D4AF37;                 /* fill gold */
+  transform:scale(1.6);
+  box-shadow:
+    0 0 20px rgba(212,175,55,.9),
+    0 0 45px rgba(212,175,55,.6),
+    0 0 80px rgba(212,175,55,.35);
+}
+
+.timeline-item:hover .timeline-card{
+  border-color:rgba(212,175,55,.6);
+  box-shadow:0 40px 90px rgba(212,175,55,.3);
+  transform:translateY(-8px);
+}

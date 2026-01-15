@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Admin | Devansh.Design</title>
+<script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-black text-white min-h-screen flex items-center justify-center">
+
+<script>
+const pass = prompt("Enter Admin Password");
+if (pass !== "dev123") {
+  document.body.innerHTML = "<h1 class='text-center mt-40'>Access Denied</h1>";
+}
+</script>
+
+<div class="w-full max-w-2xl bg-[#121212] p-8 rounded-xl border border-yellow-500/30">
+  <h1 class="text-3xl text-yellow-500 font-bold mb-6 text-center">Admin Panel</h1>
+
+  <div class="space-y-4">
+    <input id="type" placeholder="Type (Case Study / Re-Design)" class="w-full p-3 bg-black border border-gray-700">
+    <input id="title" placeholder="Project Title" class="w-full p-3 bg-black border border-gray-700">
+    <textarea id="desc" placeholder="Description" class="w-full p-3 bg-black border border-gray-700"></textarea>
+    <input id="image" placeholder="Image path (wallpaper.jpg)" class="w-full p-3 bg-black border border-gray-700">
+    <input id="tools" placeholder="Tools (comma separated)" class="w-full p-3 bg-black border border-gray-700">
+
+    <button onclick="saveProject()" class="w-full bg-yellow-500 text-black py-3 font-bold">
+      Save Project
+    </button>
+  </div>
+
+  <hr class="my-6 border-white/10">
+
+  <h2 class="text-xl mb-4">Saved Projects</h2>
+  <div id="list" class="space-y-3"></div>
+</div>
+
+<script>
+const list = document.getElementById("list");
+
+function loadProjects() {
+  list.innerHTML = "";
+  const projects = JSON.parse(localStorage.getItem("projects")) || [];
+
+  projects.forEach((p, i) => {
+    list.innerHTML += `
+      <div class="flex justify-between border border-white/10 p-3">
+        <span>${p.title}</span>
+        <button onclick="deleteProject(${i})" class="text-red-500">Delete</button>
+      </div>
+    `;
+  });
+}
+
+function saveProject() {
+  const projects = JSON.parse(localStorage.getItem("projects")) || [];
+
+  projects.push({
+    type: type.value,
+    title: title.value,
+    description: desc.value,
+    image: image.value,
+    tools: tools.value.split(",").map(t => t.trim())
+  });
+
+  localStorage.setItem("projects", JSON.stringify(projects));
+  type.value = title.value = desc.value = image.value = tools.value = "";
+  loadProjects();
+}
+
+function deleteProject(index) {
+  const projects = JSON.parse(localStorage.getItem("projects"));
+  projects.splice(index, 1);
+  localStorage.setItem("projects", JSON.stringify(projects));
+  loadProjects();
+}
+
+loadProjects();
+</script>
+
+</body>
+</html>
